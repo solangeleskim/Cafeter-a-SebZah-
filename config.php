@@ -1,0 +1,4 @@
+<?php
+define('STRIPE_PUBLISHABLE_KEY', 'pk_test_51UgS553DNfMA3LuMPGzotCDTaDI0W4NRrACRJ1AVSrVJnF2Z0WplGmc9povSlwx9YDJp560wUU1QO1jdqt7re4f600Fsw7eomJ'); 
+define('STRIPE_SECRET_KEY', 'sk_test_51UgS553DNfMA3LuMoAKvAej9ozS2Ez20TGyOhxRrtsSs9g3jeiCCpLEBTdeHxuckw5ARuyNefeybqVdpjkH8eOLq00BQwYriRh'); 
+?>
